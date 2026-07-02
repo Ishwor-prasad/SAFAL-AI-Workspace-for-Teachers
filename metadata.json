@@ -1,0 +1,6 @@
+{
+  "name": "SAFAL AI Workspace",
+  "description": "Nepal's first AI Workspace designed specifically for teachers, providing a unified workspace of carefully selected AI tools, custom prompts, and curriculum resources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
